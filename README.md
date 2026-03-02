@@ -1,3 +1,3 @@
 # practica-git-basico
 
-# Iniciando mis prácticas
+**Iniciando mis prácticas**
